@@ -20,6 +20,10 @@ defaults write com.apple.dock magnification -bool true
 defaults write com.apple.dock largesize -int 80
 # Minimize to application icon
 defaults write com.apple.dock minimize-to-application -bool true
+# Fast autohide
+defaults write com.apple.dock autohide -bool true
+defaults write com.apple.dock autohide-time-modifier -float 0.15
+defaults write com.apple.dock autohide-delay -float 0
 killall Dock
 
 # Finder
