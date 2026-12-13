@@ -26,4 +26,4 @@ git_branch() {
 setopt PROMPT_SUBST
 PROMPT='%F{cyan}%n%f %F{yellow}  %1~%f$(git_branch) %F{gray}%%%f '
 
-source "/Users/jannisgehring/.zsh_aliases"
+source "$HOME/.zsh_aliases"

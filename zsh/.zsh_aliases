@@ -1,7 +1,7 @@
 # General
 alias c='clear'
 alias x='exit'
-alias o='open'
+alias o='xdg-open'
 alias src='cd ~/src'
 alias u='cd .. ; clear ; ls -la'
 alias ll='ls -alF'
@@ -63,7 +63,7 @@ alias gti='git'
 alias sl='ls'
 
 # system administration
-alias updgrade='brew update && brew upgrade && echo "UP TO DATE"'
+alias updgrade='sudo dnf upgrade --refresh && echo "UP TO DATE"'
 
 
 # Conda
